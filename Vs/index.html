@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>I'm Sorry, My Love 💜</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&family=Great+Vibes&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- CUSTOM CURSOR -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-trail" id="cursorTrail"></div>
+
+  <!-- LOADING SCREEN -->
+  <div class="loading-screen" id="loadingScreen">
+    <div class="loading-content">
+      <div class="loading-heart">💜</div>
+      <div class="loading-text">Preparing something from the heart...</div>
+      <div class="loading-bar"><div class="loading-fill" id="loadingFill"></div></div>
+    </div>
+  </div>
+
+  <!-- FLOATING HEARTS CANVAS -->
+  <canvas id="heartsCanvas"></canvas>
+
+  <!-- MUSIC PLAYER -->
+  <div class="music-btn" id="musicBtn" title="Toggle Music">
+    <span class="music-icon">🎵</span>
+    <span class="music-label">Play</span>
+  </div>
+  <audio id="bgMusic" loop>
+    <source src="https://320.pagalnew.com/download-320k.php?id=52271" type="audio/mpeg" />
+  </audio>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-logo">💜 For Her</div>
+    <div class="nav-links">
+      <a href="#hero">Home</a>
+      <a href="#letter">Letter</a>
+      <a href="#memories">Memories</a>
+      <a href="#love">Why You</a>
+      <a href="#forgive">Forgive?</a>
+    </div>
+    <div class="nav-heart">&#x2665;</div>
+  </nav>
+
+  <!-- HERO SECTION -->
+  <section class="hero" id="hero">
+    <div class="hero-bg-orbs">
+      <div class="orb orb1"></div>
+      <div class="orb orb2"></div>
+      <div class="orb orb3"></div>
+    </div>
+    <div class="hero-content">
+      <p class="hero-eyebrow">A message from my heart</p>
+      <h1 class="hero-title">I'm <em>Sorry</em></h1>
+      <div class="hero-divider"></div>
+      <p class="hero-subtitle typing-text" id="typingText"></p>
+      <a href="#letter" class="hero-cta">Read My Heart ↓</a>
+    </div>
+    <div class="scroll-indicator">
+      <div class="scroll-dot"></div>
+    </div>
+  </section>
+
+  <!-- APOLOGY LETTER -->
+  <section class="letter-section" id="letter">
+    <div class="section-label">My Apology</div>
+    <h2 class="section-title">A Letter From The Heart</h2>
+    <div class="letter-card">
+      <div class="letter-header">
+        <span class="letter-date">Written with love, today & always</span>
+        <span class="letter-seal">💌</span>
+      </div>
+      <div class="letter-body">
+        <p class="letter-p">My love,</p>
+        <p class="letter-p">
+          I know I messed up. And no words will ever feel enough to describe
+          how deeply sorry I am for hurting you. The one
+          who has given me so much warmth, so much patience, so much of yourself.
+        </p>
+        <p class="letter-p">
+          You didn't deserve what I did. You never do. You are the kind of person
+          who loves without making it count, who stays when it's hard, who makes even
+          ordinary days feel like something sacred. I took that for granted, and I
+          hate myself for it.
+        </p>
+        <p class="letter-p">
+          I've been sitting here, thinking about all the moments you've chosen me —
+          even when I wasn't my best self. And I realise how lucky I am, and how
+          terrified I am of losing you.
+        </p>
+        <p class="letter-p">
+          You are my chaos, my calm, my rabbit, my peace. You are home.
+          Please give me the chance to be better — for you, for us, for the
+          future we talk about in whispers.
+        </p>
+        <p class="letter-p letter-sign">
+          Forever yours, hopelessly & completely,<br />
+          <em>The idiot who loves you more than words 💜</em>
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- MEMORIES GALLERY -->
+  <section class="memories-section" id="memories">
+    <div class="section-label">Our Story</div>
+    <h2 class="section-title">Every Moment With You</h2>
+    <p class="section-sub">These are the moments that made my whole world.</p>
+    <div class="memories-grid">
+      <div class="memory-card" data-caption="Where it all began ✨">
+        <div class="memory-img-wrap">
+          <img src="We.jpeg" alt="We first met" />
+          <div class="memory-overlay">
+            <span class="memory-label">We First Met</span>
+          </div>
+        </div>
+      </div>
+      <div class="memory-card" data-caption="Just us, always 💜">
+        <div class="memory-img-wrap">
+          <img src="Us.jpeg" alt="Us" />
+          <div class="memory-overlay">
+            <span class="memory-label">Us</span>
+          </div>
+        </div>
+      </div>
+      <div class="memory-card" data-caption="My favourite kind of chaos 🌪️">
+        <div class="memory-img-wrap">
+          <img src="Chaos.jpeg" alt="My chaos queen" />
+          <div class="memory-overlay">
+            <span class="memory-label">My Chaos Queen</span>
+          </div>
+        </div>
+      </div>
+      <div class="memory-card" data-caption="My little rabbituu 🐰">
+        <div class="memory-img-wrap">
+          <img src="Raa.jpeg" alt="My rabbituu" />
+          <div class="memory-overlay">
+            <span class="memory-label">My Rabbituu</span>
+          </div>
+        </div>
+      </div>
+      <div class="memory-card" data-caption="You are my peace 🕊️">
+        <div class="memory-img-wrap">
+          <img src="Peace.jpeg" alt="My peace" />
+          <div class="memory-overlay">
+            <span class="memory-label">My Peace</span>
+          </div>
+        </div>
+      </div>
+      <div class="memory-card featured-memory" data-caption="My home 🏡">
+        <div class="memory-img-wrap">
+          <img src="Future.jpeg" alt="My future home" />
+          <div class="memory-overlay">
+            <span class="memory-label">My Future Home</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox">
+      <button class="lightbox-close" id="lightboxClose">✕</button>
+      <img class="lightbox-img" id="lightboxImg" src="" alt="" />
+      <p class="lightbox-caption" id="lightboxCaption"></p>
+    </div>
+  </section>
+
+  <!-- WHY I LOVE YOU -->
+  <section class="love-section" id="love">
+    <div class="section-label">From My Soul</div>
+    <h2 class="section-title">Why You Mean <em>Everything</em></h2>
+    <div class="love-grid">
+      <div class="love-card" data-delay="0">
+        <div class="love-icon">🌙</div>
+        <h3>Your Mind</h3>
+        <p>The way you think, question, wonder — your mind is a universe I want to explore forever.</p>
+      </div>
+      <div class="love-card" data-delay="100">
+        <div class="love-icon">😂</div>
+        <h3>Your Laugh</h3>
+        <p>It's the most beautiful sound in my world. I will do anything just to hear it.</p>
+      </div>
+      <div class="love-card" data-delay="200">
+        <div class="love-icon">🌸</div>
+        <h3>Your Softness</h3>
+        <p>Even when the world is rough, you carry this impossible gentleness that makes everything better.</p>
+      </div>
+      <div class="love-card" data-delay="300">
+        <div class="love-icon">⚡</div>
+        <h3>Your Chaos</h3>
+        <p>You're beautifully unpredictable. Life with you is never boring — and I wouldn't trade it for anything.</p>
+      </div>
+      <div class="love-card" data-delay="400">
+        <div class="love-icon">🛡️</div>
+        <h3>Your Strength</h3>
+        <p>You handle everything with a quiet strength that I admire more than you'll ever know.</p>
+      </div>
+      <div class="love-card" data-delay="500">
+        <div class="love-icon">🏠</div>
+        <h3>You Are Home</h3>
+        <p>Wherever you are — that's where I want to be. You're not just my person, you're my home.</p>
+      </div>
+    </div>
+
+    <div class="quote-strip">
+      <div class="quote-inner" id="quoteCarousel">
+        <blockquote>"In a sea of people, my eyes will always search for you."</blockquote>
+        <blockquote>"You are my today and all of my tomorrows."</blockquote>
+        <blockquote>"I would rather spend one lifetime with you, than face all the ages of this world alone."</blockquote>
+        <blockquote>"To love you is to know the meaning of forever."</blockquote>
+        <blockquote>"You are the first and last thing on my mind each day."</blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- FORGIVE ME -->
+  <section class="forgive-section" id="forgive">
+    <div class="forgive-bg-ring ring1"></div>
+    <div class="forgive-bg-ring ring2"></div>
+    <div class="forgive-bg-ring ring3"></div>
+    <div class="section-label">The Question</div>
+    <h2 class="section-title">Will You <em>Forgive Me?</em></h2>
+    <p class="forgive-sub">I know I don't deserve it yet — but I'm asking anyway, because you are worth fighting for.</p>
+    <div class="forgive-buttons" id="forgiveButtons">
+      <button class="btn-yes" id="btnYes">Yes, I Forgive You 💜</button>
+      <button class="btn-no" id="btnNo">No 😤</button>
+    </div>
+    <p class="forgive-hint" id="forgiveHint"></p>
+  </section>
+
+  <!-- FINAL LOVE MESSAGE -->
+  <section class="final-section" id="final">
+    <div class="final-content">
+      <div class="final-heart-icon">💜</div>
+      <h2 class="final-title">You Are My <em>Everything</em></h2>
+      <p class="final-msg">
+        Whatever happens — I want you to know that loving you has been the greatest
+        privilege of my life. You make me want to be better, to try harder, to stay.
+        I promise I will. Always.
+      </p>
+      <div class="final-quote">"I carry your heart with me. I carry it in my heart."</div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-hearts">💜 · 🤍 · 💜</div>
+    <p class="footer-msg">Made with every piece of my heart, for the girl who owns it.</p>
+  </footer>
+
+  <!-- YES OVERLAY -->
+  <div class="yes-overlay" id="yesOverlay">
+    <canvas id="confettiCanvas"></canvas>
+    <div class="yes-content">
+      <div class="yes-hearts-burst" id="heartsBurst"></div>
+      <h2 class="yes-title">She Said Yes!! 💜</h2>
+      <p class="yes-msg">You have no idea how happy this makes me. I love you more than words, more than time, more than anything.</p>
+      <button class="yes-close" id="yesClose">Back to Love 💜</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
